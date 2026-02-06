@@ -1,0 +1,111 @@
+<!-- contact.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us - ENGIS Mathura</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-flex">
+      <div class="logo">
+        <h1>ENGIS</h1>
+        <p>Elite New Generation International School</p>
+      </div>
+
+      <nav class="navbar">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="#">Career</a></li>
+          <li><a href="contact.html" class="active">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="mobile-menu-btn">☰</div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container reveal-text">
+      <h1>Contact Us</h1>
+      <p>We'd love to hear from you</p>
+    </div>
+  </section>
+
+  <section class="contact container">
+    <div class="contact-info reveal-text">
+      <h3>Get in Touch</h3>
+      <p><strong>Address:</strong><br>Saraswati Kund, Masani Bypass Link Road,<br>Mathura – 281001</p>
+      <p><strong>Phone:</strong><br>+91 7618102221<br>+91 7618103331</p>
+      <p><strong>Email:</strong><br>engismathura@gmail.com</p>
+    </div>
+
+    <div class="contact-form reveal-text">
+      <h3>Send Message</h3>
+      <form id="contactForm" onsubmit="return validateForm(event)">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <input type="tel" id="phone" placeholder="Phone Number" pattern="[0-9]{10}" required>
+        <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+      <p id="formMessage"></p>
+    </div>
+  </section>
+
+  <section class="map container reveal-text">
+    <h3>Find Us</h3>
+    <!-- Replace with actual embed code from Google Maps -->
+    <div class="map-placeholder">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3541.8245996099033!2d77.6606990753368!3d27.492413176304605!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3973714e1a2b4a59%3A0x3a5f1e8e0b0b0b0b!2sSaraswati%20Kund%2C%20Mathura%2C%20Uttar%20Pradesh%20281001!5e0!3m2!1sen!2sin!4v1706520000000!5m2!1sen!2sin" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col reveal-text">
+        <h3>Elite New Generation International School</h3>
+        <p>CBSE Affiliated</p>
+        <p>Saraswati Kund, Masani Bypass Link Road,<br>Mathura – 281001</p>
+        <p><strong>Phone:</strong> +91 7618102221, +91 7618103331</p>
+        <p><strong>Email:</strong> engismathura@gmail.com</p>
+      </div>
+
+      <div class="footer-col reveal-text">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="#">Career</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col reveal-text">
+        <h3>Follow Us</h3>
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="YouTube">YT</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="copyright reveal-text">
+      <p>© 2023 Elite New Generation International School</p>
+      <p>Design By Sky Sparrowx Technology Private Limited</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

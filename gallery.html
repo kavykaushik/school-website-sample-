@@ -1,0 +1,120 @@
+<!-- gallery.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gallery - ENGIS Mathura</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-flex">
+      <div class="logo">
+        <h1>ENGIS</h1>
+        <p>Elite New Generation International School</p>
+      </div>
+
+      <nav class="navbar">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="gallery.html" class="active">Gallery</a></li>
+          <li><a href="#">Career</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="mobile-menu-btn">☰</div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container reveal-text">
+      <h1>Our Infrastructure & Facilities</h1>
+      <p>A glimpse of our modern learning environment</p>
+    </div>
+  </section>
+
+  <section class="gallery container">
+    <div class="slider-wrapper">
+      <div class="slider" id="gallerySlider">
+        <div class="slide active">
+          <img src="https://images.unsplash.com/photo-1580582932707-520aed4e9987?w=800" alt="Computer Lab">
+          <p>Computer Lab</p>
+        </div>
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1581093450021-4a7360e9a6b5?w=800" alt="Science Lab">
+          <p>Science Laboratories</p>
+        </div>
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=800" alt="Math Lab">
+          <p>Mathematics Lab</p>
+        </div>
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1547471080-700a8a97c2d1?w=800" alt="Sports">
+          <p>Sports Academy</p>
+        </div>
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=800" alt="Library">
+          <p>Digital Library</p>
+        </div>
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800" alt="Smart Class">
+          <p>Smart Classrooms</p>
+        </div>
+      </div>
+
+      <button class="slider-btn prev" onclick="prevSlide()">❮</button>
+      <button class="slider-btn next" onclick="nextSlide()">❯</button>
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid">
+      <!-- Will be populated by JS if needed, but for now, slider is main -->
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col reveal-text">
+        <h3>Elite New Generation International School</h3>
+        <p>CBSE Affiliated</p>
+        <p>Saraswati Kund, Masani Bypass Link Road,<br>Mathura – 281001</p>
+        <p><strong>Phone:</strong> +91 7618102221, +91 7618103331</p>
+        <p><strong>Email:</strong> engismathura@gmail.com</p>
+      </div>
+
+      <div class="footer-col reveal-text">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="#">Career</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col reveal-text">
+        <h3>Follow Us</h3>
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="YouTube">YT</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="copyright reveal-text">
+      <p>© 2023 Elite New Generation International School</p>
+      <p>Design By Sky Sparrowx Technology Private Limited</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
